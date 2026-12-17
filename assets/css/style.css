@@ -1,0 +1,924 @@
+/* ============================================================
+   Hotel Esplendor Cervantes — Afiche (réplica exacta de los PDFs)
+   Unidades en pt (1pt PDF = 1pt CSS). Poster: 270 × 3069.8 pt
+   ============================================================ */
+
+/* ---------- Fuentes ---------- */
+@font-face{font-family:Lora;font-style:normal;font-weight:400;font-display:block;
+  src:url(../fonts/lora-latin-400-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Lora;font-style:normal;font-weight:400;font-display:block;
+  src:url(../fonts/lora-latin-ext-400-normal.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Lora;font-style:normal;font-weight:600;font-display:block;
+  src:url(../fonts/lora-latin-600-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Lora;font-style:normal;font-weight:600;font-display:block;
+  src:url(../fonts/lora-latin-ext-600-normal.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Lora;font-style:normal;font-weight:700;font-display:block;
+  src:url(../fonts/lora-latin-700-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Lora;font-style:normal;font-weight:700;font-display:block;
+  src:url(../fonts/lora-latin-ext-700-normal.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Lora;font-style:italic;font-weight:400;font-display:block;
+  src:url(../fonts/lora-latin-400-italic.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Lora;font-style:italic;font-weight:400;font-display:block;
+  src:url(../fonts/lora-latin-ext-400-italic.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+
+@font-face{font-family:Carlito;font-style:normal;font-weight:400;font-display:block;
+  src:url(../fonts/carlito-latin-400-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Carlito;font-style:normal;font-weight:400;font-display:block;
+  src:url(../fonts/carlito-latin-ext-400-normal.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Carlito;font-style:normal;font-weight:700;font-display:block;
+  src:url(../fonts/carlito-latin-700-normal.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Carlito;font-style:normal;font-weight:700;font-display:block;
+  src:url(../fonts/carlito-latin-ext-700-normal.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Carlito;font-style:italic;font-weight:400;font-display:block;
+  src:url(../fonts/carlito-latin-400-italic.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Carlito;font-style:italic;font-weight:400;font-display:block;
+  src:url(../fonts/carlito-latin-ext-400-italic.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+@font-face{font-family:Carlito;font-style:italic;font-weight:700;font-display:block;
+  src:url(../fonts/carlito-latin-700-italic.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:Carlito;font-style:italic;font-weight:700;font-display:block;
+  src:url(../fonts/carlito-latin-ext-700-italic.woff2) format("woff2");
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
+
+/* ---------- Tokens ---------- */
+:root{
+  --cream:#f7f2e8;
+  --brown:#8d6d56;
+  --gold:#b39a6b;
+  --gold-h:#86693a;
+  --lgold:#e4d3b0;
+  --ink:#1c1b1a;
+  --body:#2c2a27;
+  --gray:#6a655d;
+  --card-b:#e9e0cc;
+  --sep:#efe7d6;
+  --serif:Lora,Georgia,"Times New Roman",serif;
+  --sans:Carlito,Calibri,"Liberation Sans",Arial,sans-serif;
+}
+
+/* ---------- Base ---------- */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{background:#2b2825;}
+body{
+  background:#2b2825;
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;}
+
+.poster{
+  position:relative;
+  width:270pt;
+  height:3069.8pt;
+  margin:0 auto;
+  background:var(--cream);
+  overflow:hidden;
+  color:var(--ink);
+}
+html[lang="es"] .poster{word-spacing:0.37pt;}
+
+/* ---------- Selector de idioma ---------- */
+.lang-switch{
+  position:fixed;
+  top:14px;right:14px;
+  z-index:50;
+  display:flex;
+  gap:6px;
+}
+.lang-switch button{
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:.08em;
+  padding:7px 11px 6px;
+  border-radius:999px;
+  border:1px solid rgba(179,154,107,.55);
+  background:rgba(28,27,26,.88);
+  color:var(--lgold);
+  cursor:pointer;
+  transition:background .15s,color .15s;
+}
+.lang-switch button:hover{background:rgba(179,154,107,.35);color:#fff;}
+.lang-switch button.active{background:var(--gold);color:#1c1b1a;border-color:var(--gold);}
+
+/* ---------- Divisor rombo —◆— ---------- */
+.rd{
+  position:absolute;
+  left:0;width:270pt;
+  height:8.5pt;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.rd i{width:33pt;height:.75pt;background:var(--gold);flex:none;}
+.rd b{
+  width:6.01pt;height:6.01pt;
+  background:var(--gold);
+  transform:rotate(45deg);
+  margin:0 7.495pt;
+  flex:none;
+}
+.rd-hero{top:52.75pt;}
+.rd-hero i{height:1.5pt;background:var(--lgold);}
+.rd-hero b{background:var(--lgold);}
+.rd-h2{top:266.875pt;}
+.rd2{top:1219.375pt;}
+.rd3{top:1721.5pt;}
+.rd3 i{height:1.5pt;}
+.rd4{top:2591.125pt;}
+.rd-ft{top:85.05pt;}
+.rd-ft i{height:1.5pt;background:var(--lgold);}
+.rd-ft b{background:var(--lgold);}
+
+/* ================= HERO ================= */
+.hero{
+  position:absolute;
+  top:0;left:0;
+  width:270pt;height:207pt;
+  background:var(--brown);
+}
+.hero h1{
+  position:absolute;
+  top:80.16pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:31.5pt;
+  line-height:40.32pt;
+  text-align:center;
+  color:#fff;
+
+  letter-spacing:.009em;
+}
+html[lang="en"] .hero h1{letter-spacing:.013em;}
+html[lang="pt"] .hero h1{letter-spacing:0;}
+.hero-subs{
+  position:absolute;
+  top:123.135pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-style:italic;
+  font-weight:400;
+  font-size:15pt;
+  line-height:20.25pt;
+  text-align:center;
+  color:var(--lgold);
+  display:none;
+}
+html[lang="es"] .hero-subs{display:block;}
+
+/* ================= HORARIOS Y SERVICIOS ================= */
+.hours h2{
+  position:absolute;
+  top:233.14pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:18.75pt;
+  line-height:24pt;
+  text-align:center;
+  color:var(--ink);
+}
+html[lang="es"] .hours h2{letter-spacing:-0.006em;}
+html[lang="en"] .hours h2,html[lang="pt"] .hours h2{letter-spacing:0;font-weight:700;}
+
+.card{
+  position:absolute;
+  left:15pt;
+  width:240pt;
+  background:#fff;
+  border:.75pt solid var(--card-b);
+  border-radius:4.5pt;
+}
+.card1{top:289.9pt;height:53.2pt;}
+.card2{top:351.4pt;height:53.2pt;}
+.card3{top:412.9pt;height:63pt;}
+.card4{top:484.1pt;height:53.2pt;}
+.card5{top:545.6pt;height:53.2pt;}
+
+.card-ic{
+  position:absolute;
+  left:12pt;top:50%;
+  width:33pt;height:33pt;
+  transform:translateY(-50%);
+}
+.card-label{
+  position:absolute;
+  left:55.51pt;right:12pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:9.375pt;
+  line-height:1.2;
+  color:var(--gold-h);
+  letter-spacing:.110em;
+}
+.card1 .card-label{top:9.37pt;}
+.card2 .card-label{top:9.37pt;}
+.card3 .card-label{top:8.62pt;}
+.card4 .card-label{top:9.42pt;}
+.card5 .card-label{top:9.42pt;}
+
+
+html[lang="en"] .card3 .card-label{top:19.86pt;}
+
+
+.card-val{
+  position:absolute;
+  left:55.51pt;right:12pt;
+  display:flex;
+  align-items:baseline;
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:15.75pt;
+  line-height:20.16pt;
+  color:var(--ink);
+}
+html[lang="en"] .card-val,html[lang="pt"] .card-val{font-weight:700;letter-spacing:-0.011em;}
+html[lang="es"] .card-val{letter-spacing:-0.014em;}
+.card1 .card-val{top:22.76pt;}
+.card2 .card-val{top:22.76pt;}
+.card3 .card-val{top:34.01pt;}
+.card4 .card-val{top:23.56pt;}
+.card5 .card-val{top:23.56pt;}
+.card-val .suf{
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:11.25pt;
+  color:var(--gray);
+  margin-left:3.7pt;
+}
+html[lang="en"] .card-val .suf,html[lang="pt"] .card-val .suf{margin-left:4pt;}
+.card-val .suf:empty{display:none;}
+
+/* ---------- Recepción ---------- */
+.reception{
+  position:absolute;
+  top:608.2pt;left:15pt;
+  width:240pt;height:44.2pt;
+  background:var(--brown);
+  border-radius:4.12pt;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  padding-left:55.12pt;
+  gap:11.06pt;
+}
+html[lang="en"] .reception{gap:11.06pt;}
+html[lang="pt"] .reception{gap:11.06pt;}
+.reception img{width:18.8pt;height:11.4pt;}
+.reception span{
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:16.5pt;
+  line-height:21.12pt;
+  color:#fff;
+  letter-spacing:0.030em;
+}
+html[lang="en"] .reception span{letter-spacing:.014em;}
+html[lang="pt"] .reception span{letter-spacing:.005em;}
+
+/* ---------- WIFI ---------- */
+.wifi{
+  position:absolute;
+  top:681.8pt;left:0;
+  width:270pt;height:25.5pt;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7.4pt;
+}
+.wifi img{width:25.5pt;height:25.5pt;}
+.wifi span{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:18.75pt;
+  line-height:24pt;
+  color:var(--ink);
+  letter-spacing:.214em;
+}
+html[lang="es"] .wifi span{letter-spacing:.176em;}
+
+/* ---------- QR ---------- */
+.qr{position:absolute;top:720pt;left:54pt;width:162pt;height:162pt;}
+.qr img{width:162pt;height:162pt;}
+
+/* ================= BANDAS ================= */
+.band{
+  position:absolute;
+  left:0;width:270pt;
+  background:var(--brown);
+  border-top:2.25pt solid var(--gold);
+  border-bottom:2.25pt solid var(--gold);
+}
+.band1{top:912pt;height:46.5pt;}
+.band2{top:1535.25pt;height:45.75pt;}
+.band3{top:1860pt;height:45.75pt;}
+.band4{top:2187pt;height:45.75pt;}
+.band .bd{
+  position:absolute;
+  width:5.246pt;height:5.246pt;
+  background:var(--lgold);
+  transform:rotate(45deg);
+}
+.band1 .bd-l{left:64.49pt;top:21.0pt;}
+.band1 .bd-r{left:200.99pt;top:21.0pt;}
+.band2 .bd-l{left:62.99pt;top:20.25pt;}
+.band2 .bd-r{left:202.49pt;top:20.25pt;}
+.band3 .bd-l{left:65.29pt;top:20.25pt;}
+.band3 .bd-r{left:199.49pt;top:20.25pt;}
+.band4 .bd-l{left:75.79pt;top:20.25pt;}
+.band4 .bd-r{left:188.99pt;top:20.25pt;}
+.band span:not(.bd){
+  position:absolute;
+  top:11.92pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:13.5pt;
+  line-height:17.28pt;
+  text-align:center;
+  color:#fff;
+  letter-spacing:0.2065em;
+}
+.band1 span:not(.bd){letter-spacing:.1995em;}
+html[lang="en"] .band1 span:not(.bd){letter-spacing:.127em;}
+html[lang="pt"] .band1 span:not(.bd){letter-spacing:.145em;}
+html[lang="en"] .band2 span:not(.bd),
+html[lang="pt"] .band2 span:not(.bd){letter-spacing:.203em;}
+html[lang="en"] .band3 span:not(.bd){letter-spacing:.2085em;}
+html[lang="pt"] .band3 span:not(.bd){letter-spacing:.212em;}
+html[lang="en"] .band4 span:not(.bd){letter-spacing:.2005em;}
+html[lang="pt"] .band4 span:not(.bd){letter-spacing:.201em;}
+
+/* ================= TÍTULOS DORADOS ================= */
+.gh{
+  position:absolute;
+  left:0;width:270pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:10.5pt;
+  line-height:12.817pt;
+  text-align:center;
+  color:var(--gold-h);
+  letter-spacing:.215em;
+}
+.gh1{top:977.75pt;letter-spacing:.187em;}
+.gh2{top:1246.25pt;letter-spacing:.189em;}
+.gh3{top:1600.25pt;letter-spacing:.195em;}
+.gh4{top:1748.0pt;letter-spacing:.191em;}
+.gh5{top:1925.0pt;letter-spacing:.197em;}
+.gh6{top:2006.75pt;letter-spacing:.199em;}
+.gh7{top:2252.0pt;letter-spacing:.184em;}
+.gh8{top:2618.0pt;letter-spacing:.169em;}
+html[lang="en"] .gh3{letter-spacing:.179em;}
+html[lang="en"] .gh4{letter-spacing:.204em;}
+html[lang="pt"] .gh4{letter-spacing:.206em;}
+html[lang="pt"] .gh3{letter-spacing:.083em;}
+html[lang="en"] .gh1,html[lang="pt"] .gh1{top:978.01pt;}
+html[lang="en"] .gh2,html[lang="pt"] .gh2{top:1246.51pt;}
+html[lang="en"] .gh3,html[lang="pt"] .gh3{top:1600.51pt;}
+html[lang="en"] .gh4,html[lang="pt"] .gh4{top:1748.26pt;}
+html[lang="en"] .gh5,html[lang="pt"] .gh5{top:1925.26pt;}
+html[lang="en"] .gh6,html[lang="pt"] .gh6{top:2007.01pt;}
+html[lang="en"] .gh7,html[lang="pt"] .gh7{top:2252.26pt;}
+html[lang="en"] .gh8,html[lang="pt"] .gh8{top:2618.26pt;}
+
+.rule{
+  position:absolute;
+  left:122.2pt;
+  width:25.6pt;height:1.5pt;
+  background:var(--gold);
+}
+.rule1{top:998.25pt;}
+.rule2{top:1266.75pt;}
+.rule3{top:1620.75pt;}
+.rule4{top:1768.5pt;}
+.rule5{top:1945.5pt;}
+.rule6{top:2028pt;}
+.rule7{top:2273.25pt;}
+.rule8{top:2638.5pt;}
+
+/* ================= CENA SHOW ================= */
+.body{
+  position:absolute;
+  left:15pt;width:240pt;
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:11.625pt;
+  text-align:center;
+  color:var(--body);
+}
+html[lang="es"] .body{letter-spacing:.010em;}
+.body1{top:1007.28pt;line-height:17pt;}
+.body2{top:1275.76pt;line-height:16.75pt;}
+
+html[lang="en"] .body2,html[lang="pt"] .body2{line-height:16.83pt;}
+
+.pcard{
+  position:absolute;
+  left:15pt;width:240pt;
+  background:#fff;
+  border-top:.75pt solid var(--card-b);
+  border-right:.75pt solid var(--card-b);
+  border-bottom:.75pt solid var(--card-b);
+  border-left:3pt solid var(--gold);
+}
+.pc1{top:1085.25pt;height:54.75pt;}
+.pc2{top:1353.75pt;height:95.25pt;}
+
+.pl{
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:12.375pt;
+  line-height:normal;
+  color:var(--ink);
+}
+html[lang="es"] .pl{letter-spacing:.022em;}
+.pp{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:18.75pt;
+  line-height:normal;
+  color:var(--ink);
+  text-align:right;
+
+  letter-spacing:.010em;
+}
+.pc1>.pl{position:absolute;top:21.22pt;left:12pt;}
+.pc1>.pp{position:absolute;top:14.14pt;right:12.83pt;}
+
+.pcard .prow{
+  position:absolute;
+  left:12pt;right:12.83pt;
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+}
+.prow1{top:14.04pt;}
+.prow2{top:53.79pt;}
+.psep{
+  position:absolute;
+  top:45.65pt;left:12pt;
+  width:212.2pt;height:.75pt;
+  background:var(--sep);
+}
+
+.note{
+  position:absolute;
+  left:0;width:270pt;
+  text-align:center;
+}
+.n-i{
+  font-family:var(--sans);
+  font-style:italic;font-weight:400;
+  font-size:10.875pt;line-height:normal;
+  color:var(--gray);
+}
+html[lang="es"] .n-i{letter-spacing:.011em;}
+.n-b{
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:12pt;line-height:normal;
+  color:var(--ink);
+}
+.n-g{
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:11.625pt;line-height:normal;
+  color:var(--gray);
+}
+html[lang="es"] .n-g{letter-spacing:.009em;}
+.n1{top:1145.4pt;}
+.n2{top:1169.82pt;}
+.n3{top:1185.93pt;}
+.n4{top:1454.4pt;}
+.n5{top:1478.07pt;}
+.n6{top:1494.18pt;}
+.n7{top:2522.4pt;}
+.n8{
+  top:2538.15pt;
+  font-family:var(--sans);
+  font-style:italic;font-weight:400;
+  font-size:10.875pt;
+  line-height:normal;
+  color:var(--gray);
+}
+.n9{top:2553.9pt;}
+
+
+
+
+
+
+
+
+
+.n8 .ul{
+  color:var(--ink);
+  font-weight:700;
+  text-decoration:underline;
+  text-decoration-thickness:.75pt;
+  text-underline-offset:2.25pt;
+  text-decoration-color:var(--gold);
+}
+html[lang="en"] .ul,html[lang="pt"] .ul{letter-spacing:-0.005em;}
+html[lang="en"] .n8 .ul,
+html[lang="pt"] .n8 .ul{
+  text-decoration-thickness:.7pt;
+  text-underline-offset:.4pt;
+  text-decoration-color:var(--ink);
+}
+
+/* ================= CITY TOURS ================= */
+.trow,.brow,.wineries .prow,.brow2{
+  position:absolute;
+  left:15pt;width:240pt;
+  height:20pt;
+}
+.trow1{top:1630.8pt;}
+.trow2{top:1657.8pt;}
+.trow3{top:1684.8pt;}
+.tl,.bl,.pl2{
+  position:absolute;
+  left:0;top:2.49pt;
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:11.25pt;
+  line-height:normal;
+  color:var(--body);
+}
+html[lang="en"] .pl2,html[lang="pt"] .pl2{letter-spacing:-0.006em;}
+html[lang="es"] .trow .tl{letter-spacing:-0.011em;}
+.bl,.pl2{font-size:12pt;top:2.53pt;}
+
+
+
+.tp,.bp,.pp2{
+  position:absolute;
+  right:0;top:0;
+  display:flex;
+  align-items:baseline;
+
+  letter-spacing:.026em;
+}
+html[lang="en"] .pp2,html[lang="pt"] .pp2{letter-spacing:.018em;}
+.tp{top:-0.29pt;}
+.tp .big{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:13.125pt;
+  line-height:normal;
+  color:var(--ink);
+
+  letter-spacing:.018em;
+}
+html[lang="en"] .tp .big,html[lang="pt"] .tp .big{letter-spacing:.019em;}
+.tp .tc{
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:9.375pt;
+  color:var(--gray);
+  margin-left:.84pt;
+  white-space:pre;
+
+  letter-spacing:.012em;
+}
+html[lang="en"] .tp .tc,html[lang="pt"] .tp .tc{letter-spacing:0;}
+.tp .tcc{
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:10.125pt;
+  color:var(--body);
+
+  letter-spacing:.007em;
+}
+html[lang="en"] .tp .tcc,html[lang="pt"] .tp .tcc{letter-spacing:0;}
+html[lang="en"] .tp .tcc,html[lang="pt"] .tp .tcc{margin-left:.92pt;}
+html[lang="en"] .tp .tc,
+html[lang="pt"] .tp .tc{margin-left:2.93pt;}
+
+.leader{
+  position:absolute;
+  height:1.5pt;
+  background:var(--gold);
+}
+.wineries .leader,.brow2 .leader{
+  background:repeating-linear-gradient(90deg,var(--gold) 0 1.5pt,transparent 1.5pt 3pt);
+}
+.trow1 .leader{left:60.8pt;width:76.4pt;top:8.7pt;}
+.trow2 .leader{left:66.8pt;width:73.4pt;top:8.7pt;}
+.trow3 .leader{left:111pt;width:31.5pt;top:8.7pt;}
+.leader.dot{
+  background:repeating-linear-gradient(90deg,var(--gold) 0 1.5pt,transparent 1.5pt 3pt);
+}
+
+/* ---------- Tours privados ---------- */
+.priv{
+  position:absolute;
+  top:1775.17pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:13.5pt;
+  line-height:17.28pt;
+  text-align:center;
+  color:var(--ink);
+}
+html[lang="es"] .priv{letter-spacing:-0.008em;}
+html[lang="en"] .priv{letter-spacing:.009em;}
+html[lang="pt"] .priv{letter-spacing:.001em;}
+
+.btn{
+  position:absolute;
+  top:1803.4pt;left:15pt;
+  width:240pt;height:30.75pt;
+  background:#fff;
+  border:.75pt solid var(--gold);
+  border-radius:4.5pt;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding-top:7.6pt;
+  text-align:center;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:10.5pt;
+  line-height:normal;
+  color:var(--ink);
+  letter-spacing:.103em;
+  cursor:pointer;
+}
+
+
+/* ================= MOVILIDAD ================= */
+.cars{
+  position:absolute;
+  top:1951.41pt;left:0;width:270pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:11.25pt;
+  line-height:18pt;
+  text-align:center;
+  color:var(--ink);
+  letter-spacing:.079em;
+}
+html[lang="en"] .cars,html[lang="pt"] .cars{letter-spacing:.005em;}
+.brow{top:2038.79pt;}
+.brow .leader{left:33.8pt;width:100.4pt;top:9.46pt;}
+.bp{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:13.875pt;
+  line-height:normal;
+  color:var(--ink);
+
+  letter-spacing:.026em;
+}
+.bp{top:-0.28pt;}
+html[lang="en"] .bp,html[lang="pt"] .bp{letter-spacing:0;}
+.bnote{
+  position:absolute;
+  top:2066.4pt;left:0;width:270pt;
+  font-family:var(--sans);
+  font-style:italic;font-weight:400;
+  font-size:10.875pt;line-height:normal;
+  text-align:center;
+  color:var(--gray);
+}
+
+
+/* ---------- Caja de traslados ---------- */
+.trbox{
+  position:absolute;
+  top:2094.8pt;left:15pt;
+  width:240pt;height:66.7pt;
+  background:#fff;
+  border-left:3pt solid var(--gold);
+}
+.tr{
+  position:absolute;
+  top:9.71pt;left:0;
+  width:237pt;
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:10.875pt;
+  line-height:15.75pt;
+  text-align:center;
+  color:var(--body);
+
+  letter-spacing:0;
+}
+html[lang="en"] .tr,html[lang="pt"] .tr{letter-spacing:.004em;}
+
+.tr b{
+  font-weight:700;
+  color:var(--ink);
+  text-decoration:underline;
+  text-decoration-thickness:.75pt;
+  text-underline-offset:2.25pt;
+  text-decoration-color:var(--gold);
+}
+html[lang="en"] .tr b,
+html[lang="pt"] .tr b{
+  text-decoration-thickness:.7pt;
+  text-underline-offset:.4pt;
+  text-decoration-color:var(--ink);
+}
+
+/* ================= BODEGAS ================= */
+.wineries .prow-a{top:2284.04pt;}
+.wineries .prow-b{top:2311.79pt;}
+.pp2{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:13.875pt;
+  line-height:normal;
+  color:var(--ink);
+}
+.wineries .prow-a .leader{left:103.5pt;width:84pt;top:9.46pt;}
+.wineries .prow-b .leader{left:162pt;width:24.8pt;top:9.46pt;}
+
+/* ---------- One Day Tour ---------- */
+.odt{
+  position:absolute;
+  top:2339.2pt;left:15pt;
+  width:240pt;height:164.3pt;
+  background:#fff;
+  border:.75pt solid var(--gold);
+}
+.odt-t{
+  position:absolute;
+  top:14.2pt;left:0;width:238.5pt;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:16.5pt;
+  line-height:21.12pt;
+  text-align:center;
+  color:var(--ink);
+}
+html[lang="en"] .odt-t,html[lang="pt"] .odt-t{letter-spacing:.014em;}
+.odt-b{
+  position:absolute;
+  top:42.88pt;left:0;width:238.5pt;
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:11.625pt;
+  line-height:17pt;
+  text-align:center;
+  color:var(--body);
+}
+html[lang="es"] .odt-b{letter-spacing:.012em;}
+html[lang="en"] .odt-b,html[lang="pt"] .odt-b{line-height:16.6pt;}
+.odt-p{
+  position:absolute;
+  top:118.56pt;left:0;width:238.5pt;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:24pt;
+  line-height:30.72pt;
+  text-align:center;
+  color:var(--gold-h);
+
+  letter-spacing:.019em;
+}
+html[lang="en"] .odt-p,html[lang="pt"] .odt-p{letter-spacing:0;}
+
+/* ---------- Bouza ---------- */
+.brow2-a{top:2649.29pt;}
+.brow2-b{top:2677.79pt;}
+.brow2-c{top:2705.54pt;}
+.brow2-a .leader{left:67.5pt;width:128.2pt;top:9.46pt;}
+.brow2-b .leader{left:103.5pt;width:87pt;top:9.46pt;}
+.brow2-c .leader{left:107.2pt;width:92.3pt;top:9.46pt;}
+.alm{
+  position:absolute;
+  top:2735.92pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:600;
+  font-size:13.5pt;
+  line-height:17.28pt;
+  text-align:center;
+  color:var(--ink);
+}
+html[lang="es"] .alm{letter-spacing:-0.012em;}
+html[lang="en"] .alm,html[lang="pt"] .alm{letter-spacing:.012em;}
+
+/* ---------- CTA ---------- */
+.cta{
+  position:absolute;
+  top:2777.2pt;left:15pt;
+  width:240pt;height:60pt;
+  background:var(--ink);
+}
+.cta::after{
+  content:"";
+  position:absolute;
+  inset:3.4pt;
+  border:.75pt solid var(--gold);
+  pointer-events:none;
+}
+.cta1{
+  position:absolute;
+  top:15.82pt;left:0;width:240pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:11.625pt;
+  line-height:14.19pt;
+  text-align:center;
+  color:#fff;
+  letter-spacing:.1425em;
+}
+.cta2{
+  position:absolute;
+  top:32.05pt;left:0;width:240pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:10.5pt;
+  line-height:12.817pt;
+  text-align:center;
+  color:var(--lgold);
+  letter-spacing:.221em;
+}
+
+html[lang="en"] .cta2{top:32.32pt;letter-spacing:.182em;}
+html[lang="pt"] .cta2{top:32.32pt;letter-spacing:.192em;}
+html[lang="pt"] .cta2{letter-spacing:.203em;}
+
+/* ================= FOOTER ================= */
+.footer{
+  position:absolute;
+  top:2867.2pt;left:0;
+  width:270pt;height:202.6pt;
+  background:var(--brown);
+}
+.ft-name{
+  position:absolute;
+  top:35.2pt;left:0;width:270pt;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:17.25pt;
+  line-height:22.08pt;
+  text-align:center;
+  color:#fff;
+}
+html[lang="en"] .ft-name,html[lang="pt"] .ft-name{letter-spacing:.015em;}
+.ft-cp{
+  position:absolute;
+  top:62.02pt;left:0;width:270pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:9.75pt;
+  line-height:11.9pt;
+  text-align:center;
+  color:var(--lgold);
+  letter-spacing:.2155em;
+}
+html[lang="en"] .ft-cp,html[lang="pt"] .ft-cp{top:62.31pt;}
+html[lang="en"] .ft-cp{letter-spacing:.2228em;}
+html[lang="pt"] .ft-cp{letter-spacing:.2237em;}
+.ft-phones{
+  position:absolute;
+  top:102.57pt;left:0;width:270pt;
+  font-family:var(--sans);
+  font-weight:400;
+  font-size:12.75pt;
+  line-height:20.25pt;
+  text-align:center;
+  color:#fff;
+}
+html[lang="es"] .ft-phones{letter-spacing:.009em;}
+html[lang="en"] .ft-phones,html[lang="pt"] .ft-phones{top:102.82pt;}
+.ft-site{
+  position:absolute;
+  top:154.37pt;left:0;width:270pt;
+  font-family:var(--sans);
+  font-weight:700;
+  font-size:12pt;
+  line-height:14.65pt;
+  text-align:center;
+  color:#fff;
+  letter-spacing:.0955em;
+}
+html[lang="en"] .ft-site,html[lang="pt"] .ft-site{top:154.56pt;}
+
+/* ============ EN/PT: toda la tipografía Lora pasa a Regular ============ */
+html[lang="en"] .reception span,html[lang="pt"] .reception span,
+html[lang="en"] .tp .big,html[lang="pt"] .tp .big,
+html[lang="en"] .ft-name,html[lang="pt"] .ft-name,
+html[lang="en"] .wifi span,html[lang="pt"] .wifi span{
+  font-weight:400;
+}
+
+/* ---------- Pantallas pequeñas ---------- */
+@media (max-width:359.98px){
+  .poster{transform:scale(calc(100vw / 360));transform-origin:top center;}
+}
